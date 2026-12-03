@@ -1,6 +1,8 @@
 ---
-name: XRAY
-description: Hardware, Firmware, Wearable & Mobile Reverse Engineering suite combining evidence-first REA methodology with APK decompilation (JADX/apktool), Frida SSL unpinning, BLE packet protocol analysis, binary watchface/firmware mapping, and Android/Linux device debugging.
+name: xray
+description: Hardware, Firmware, Wearable & Mobile Reverse Engineering suite combining evidence-first REA methodology with APK decompilation, Frida SSL unpinning, optional android-re-mcp, BLE packet roundtrip analysis, and binary firmware mapping. Use when reverse engineering APKs, BLE protocols, or wearable firmware. Do NOT use for writing new robot firmware (use titan).
+license: MIT
+compatibility: Python 3.10+, JADX, apktool, Frida, ADB (run untrusted samples inside isolated VM)
 ---
 
 # Xray — Hardware, Firmware & Mobile Reverse Engineering
@@ -17,9 +19,12 @@ Evidence-first reverse engineering playbook for **Hardware, Firmware, BLE wearab
 
 ---
 
-## Reference Module
+## Reference Module & Tools
 
 - **Mobile, BLE & Binary Firmware Playbook**: [`references/mobile-and-ble-re.md`](references/mobile-and-ble-re.md)
+- **BLE Roundtrip Packet Utility**: [`scripts/ble_decode.py`](scripts/ble_decode.py) (`python -B scripts/ble_decode.py --self-test`)
+- **Optional Toolchain Pack (`android-re-mcp`, MIT)**: 89 tools wrapping `apktool`, `jadx`, `Frida`, and `mitmproxy` (pin exact version and audit tool list before enabling).
+- **Mandatory Security Rule**: Analyze untrusted APKs/firmware **inside an isolated VM**, and **never auto-approve** MCP/ADB tools that touch a live device (untrusted binary strings/symbols can contain prompt-injection payloads).
 ---
 
 ## Mandatory Self-Audit & Revise-Before-Delivery Gate
