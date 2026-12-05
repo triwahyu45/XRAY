@@ -22,6 +22,7 @@ Evidence-first reverse engineering playbook for **Hardware, Firmware, BLE wearab
 ## Reference Module & Tools
 
 - **Mobile, BLE & Binary Firmware Playbook**: [`references/mobile-and-ble-re.md`](references/mobile-and-ble-re.md)
+- **Installed Source Skill (`reverse-engineer-anything`)**: Full evidence-first REA forensics & reconstruction skill is installed locally as sibling skill **`reverse-engineer-anything`** (`../reverse-engineer-anything/SKILL.md`).
 - **BLE Roundtrip Packet Utility**: [`scripts/ble_decode.py`](scripts/ble_decode.py) (`python -B scripts/ble_decode.py --self-test`)
 - **Optional Toolchain Pack (`android-re-mcp`, MIT)**: 89 tools wrapping `apktool`, `jadx`, `Frida`, and `mitmproxy` (pin exact version and audit tool list before enabling).
 - **Mandatory Security Rule**: Analyze untrusted APKs/firmware **inside an isolated VM**, and **never auto-approve** MCP/ADB tools that touch a live device (untrusted binary strings/symbols can contain prompt-injection payloads).
