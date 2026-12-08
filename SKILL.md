@@ -1,6 +1,6 @@
 ---
 name: xray
-description: Hardware, Firmware, Wearable & Mobile Reverse Engineering suite combining evidence-first REA methodology with APK decompilation, Frida SSL unpinning, optional android-re-mcp, BLE packet roundtrip analysis, and binary firmware mapping. Use when reverse engineering APKs, BLE protocols, or wearable firmware. Do NOT use for writing new robot firmware (use titan).
+description: "Hardware, Firmware, Wearable & Mobile Reverse Engineering suite (REA, APK decompilation, Frida SSL unpinning, android-re-mcp, BLE packet roundtrips, binary firmware mapping). NOT for writing new robot firmware (titan)."
 license: MIT
 compatibility: Python 3.10+, JADX, apktool, Frida, ADB (run untrusted samples inside isolated VM)
 ---

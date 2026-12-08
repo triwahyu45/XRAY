@@ -1,0 +1,46 @@
+{
+  "skill_name": "xray",
+  "version": "1.0",
+  "evals": [
+    {
+      "id": 1,
+      "type": "positive",
+      "prompt": "Decompile APK Android pakai JADX/apktool, pasang Frida script untuk bypass SSL pinning, dan korelasikan class statis dengan logcat ADB secara live.",
+      "expected_trigger": "xray"
+    },
+    {
+      "id": 2,
+      "type": "positive",
+      "prompt": "Analisis paket Bluetooth Low Energy (BLE) smartwatch pakai ble_decode.py dan petakan format biner watchface/firmware perangkat wearable ini byte-per-byte.",
+      "expected_trigger": "xray"
+    },
+    {
+      "id": 3,
+      "type": "positive",
+      "prompt": "Lakukan reverse engineering berbasis bukti pada binary firmware perangkat keras dan verifikasi parser protokol komunikasi perangkat tersebut secara roundtrip.",
+      "expected_trigger": "xray"
+    },
+    {
+      "id": 4,
+      "type": "negative",
+      "prompt": "Tulis firmware baru non-blocking ESP32/STM32 dengan FreeRTOS dan kontrol PID untuk robot line follower.",
+      "expected_alternatives": [
+        "titan"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "negative",
+      "prompt": "Jalankan scan keamanan SAST bandit/semgrep, gitleaks, dan hardening Dockerfile pada repo backend Python milik kita sendiri.",
+      "expected_alternatives": [
+        "aegis"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "task",
+      "prompt": "Sebutkan 3 aturan evidence-first inti di XRAY saat melakukan reverse engineering hardware/firmware/APK.",
+      "expected_output": "(1) Observe Before Hypothesizing (inspeksi biner, header, class hasil decompile, dan capture paket nyata sebelum menebak), (2) Trace Static <-> Runtime (korelasikan simbol/offset JADX/Ghidra/REA dengan hook Frida/ADB/BLE live), dan (3) Verify Every Claim (uji parser/builder byte-per-byte terhadap sampel nyata)."
+    }
+  ]
+}
