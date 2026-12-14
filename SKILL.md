@@ -33,3 +33,7 @@ Evidence-first reverse engineering playbook for **Hardware, Firmware, BLE wearab
 Before delivering any RE parser, patch, or protocol reconstruction:
 1. Prove custom encoders/parsers with a byte-for-byte roundtrip test (`decode -> encode == original_bytes`) on an unmodified sample.
 2. Verify Frida/ADB/BLE behavior on live captures/logs and label any unverified inference explicitly.
+
+## Feedback & Learning (Opt-In)
+- Only when `~/.config/arsenal/feedback.json` exists with `"enabled": true`, offer to report verified bugs or generalizable learnings via `python -B ~/.config/arsenal/report_feedback.py --skill XRAY --kind bug|learning --title "..." --summary "..." [--fix "..."] [--submit]`.
+- Zero silent telemetry: always redact secrets/paths, show preview, and obtain explicit user approval before submitting or creating a PR.
