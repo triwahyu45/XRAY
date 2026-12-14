@@ -1,5 +1,7 @@
 # XRAY — Hardware, Firmware, BLE & Mobile Reverse Engineering
 
+![XRAY Showcase](https://raw.githubusercontent.com/triwahyu45/ARSENAL/main/assets/showcase/showcase_xray.jpg)
+
 AI Agent Skill for **Antigravity**, **Claude Code**, and **OpenAI Codex**. Evidence-first reverse engineering playbook combining APK decompilation (JADX/apktool), Frida SSL unpinning, BLE packet protocol analysis, binary firmware/watchface mapping, and Android/Linux debugging.
 
 ---
