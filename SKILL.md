@@ -34,6 +34,8 @@ Before delivering any RE parser, patch, or protocol reconstruction:
 1. Prove custom encoders/parsers with a byte-for-byte roundtrip test (`decode -> encode == original_bytes`) on an unmodified sample.
 2. Verify Frida/ADB/BLE behavior on live captures/logs and label any unverified inference explicitly.
 
+Optional support: [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
+
 ## Updates & Feedback (Optional)
 
 - **Weekly update check (read-only):** At most every 7 days, if `~/.config/arsenal/check_updates.py` exists, run `python -B ~/.config/arsenal/check_updates.py --quiet` (zero telemetry, never auto-overwrites; disable with `--disable`).

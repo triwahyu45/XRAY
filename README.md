@@ -51,3 +51,7 @@ git clone https://github.com/triwahyu45/XRAY.git ~/.claude/skills/XRAY
 ## When to Trigger / Search Keywords
 
 `xray`, `reverse engineering`, `apk`, `jadx`, `apktool`, `frida`, `ssl unpinning`, `ble packet`, `firmware`, `watchface`, `ghidra`
+
+## Optional support
+
+ARSENAL skills are free and open source under the MIT License. If you'd like to support maintenance, use [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
