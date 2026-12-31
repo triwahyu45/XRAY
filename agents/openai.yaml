@@ -1,0 +1,4 @@
+interface:
+  display_name: "XRAY"
+  short_description: "Document authorized hardware and file-format investigations."
+  brand_color: "#10B981"
